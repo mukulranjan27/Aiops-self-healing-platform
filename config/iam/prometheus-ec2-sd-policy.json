@@ -1,0 +1,11 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "PrometheusEc2ServiceDiscovery",
+      "Effect": "Allow",
+      "Action": ["ec2:DescribeInstances", "ec2:DescribeAvailabilityZones"],
+      "Resource": "*"
+    }
+  ]
+}
